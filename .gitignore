@@ -1,0 +1,9 @@
+# Binarios
+app
+*.o
+*.out
+a.out
+
+# Editor / SO
+*.swp
+.DS_Store
